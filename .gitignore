@@ -1,0 +1,17 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# PHP specific
+/vendor/
+/composer.lock
